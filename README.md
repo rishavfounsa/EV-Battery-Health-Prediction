@@ -1,32 +1,40 @@
 # EV Battery Health and Remaining Useful Life Prediction System
 
-An AI/ML-based web application that predicts EV battery health status using battery sensor data such as voltage, current, temperature, and power.
+An AI/ML-based web application that predicts **EV battery health status and remaining useful life (RUL)** using battery sensor data such as voltage, current, temperature, and power.
 
 ## Features
-- Battery health prediction
-- Battery health score
-- Interactive dashboard graphs
+- Battery health prediction (Good / Moderate / Degraded)
+- Battery health score calculation
+- Remaining Useful Life (RUL) prediction
+- Interactive dashboard with graphs
 - CSV upload support
+- Docker container support
+- Web application dashboard
 
 ## Project Overview
 
-This project predicts the health of an Electric Vehicle (EV) battery using machine learning.  
-The system analyzes battery sensor data and classifies the battery health into three categories:
+Electric vehicle batteries degrade over time, making it important to monitor battery health and predict remaining life.
 
-- Good
-- Moderate
-- Degraded
+This project uses **machine learning models** to analyze battery sensor data and predict:
 
-The application also provides a health score and interactive visualizations.
+- Battery health condition
+  --Good
+  --Moderate
+  --Degraded
+- Battery health score
+- Remaining useful life (RUL)
+
+The system processes battery sensor data and displays results in an **interactive dashboard** with visualizations.
 
 ## Tech Stack
 
 - Python
 - Flask
-- Scikit-Learn
+- Scikit-learn
 - Pandas
-- Plotly
 - NumPy
+- Plotly
+- Docker
 
 ## How to Run
 
@@ -58,9 +66,15 @@ voltage, current, temperature, power
 
 The system will display:
 
+The dashboard displays:
+
 - Battery Health Status
 - Battery Health Score
-- Interactive graphs for voltage, current, and power
+- Remaining Useful Life (RUL)
+- Voltage graph
+- Current graph
+- Power graph
+- Uploaded data table
 
 ## Dashboard Preview
 
@@ -94,4 +108,4 @@ The model predicts the battery health state:
 - Deep learning model for battery degradation prediction
 - Real-time IoT battery monitoring
 - Mobile dashboard for EV owners
-- Predict remaining battery life
+- Cloud deployment (AWS / Render)
