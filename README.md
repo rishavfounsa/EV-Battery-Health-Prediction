@@ -64,9 +64,14 @@ The system will display:
 
 ## Dashboard Preview
 
-[Dashboard](images/dashboard_1.png)
-[Dashboard](images/dashboard_2.png)
-[Dashboard](images/dashboard_3.png)
+### Prediction Result
+![Dashboard](images/dashboard_1.png)
+
+### Graph Visualization
+![Graphs](images/dashboard_2.png)
+
+### Data Table
+![Table](images/dashboard_3.png)
 
 
 ## Machine Learning Model
