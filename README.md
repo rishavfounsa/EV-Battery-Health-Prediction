@@ -64,9 +64,9 @@ The system will display:
 
 ## Dashboard Preview
 
-![dashboard_1](images/dashboard_1.png)
-[dashboard_2](images/dashboard_2.png)
-[dashboard_3](images/dashboard_3.png)
+[Dashboard](images/dashboard_1.png)
+[Dashboard](images/dashboard_2.png)
+[Dashboard](images/dashboard_3.png)
 
 
 ## Machine Learning Model
